@@ -6,7 +6,11 @@ My Journey to Free Bitcoin 🌟 So, I was casually browsing the internet when I 
 
 **Step 1:** Sign Up First things first, head over to [https://mex2pay.com/](https://mex2pay.com/). Signing up is a breeze, and it only takes a few minutes. Just fill in your details and create an account. Easy peasy!
 
+![](https://img001.prntscr.com/file/img001/dguPMb6GQ_qbn7hhyjrhkw.png)
+
 **Step 2:** Use the Promo Code 💻 Once you’ve signed up, navigate to the “Promo” tab on the site. Here’s where the magic happens. **Enter the promo code RT900.** This free Bitcoin promo code 2024 is your golden ticket to some extra BTC in your wallet.
+
+![](https://img001.prntscr.com/file/img001/i33Jp_poRn2DCoKvvEhBdw.png)
 
 **Step 3:** Activate Your Account 🔓 After entering the promo code, make sure to activate your account. This step is crucial to ensure that you’re eligible for the free Bitcoin.
 
