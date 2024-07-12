@@ -8,7 +8,11 @@ My Journey to Free Bitcoin 🌟 So, I was casually browsing the internet when I 
 
 ![](https://img001.prntscr.com/file/img001/dguPMb6GQ_qbn7hhyjrhkw.png)
 
-**Step 2:** Use the Promo Code 💻 Once you’ve signed up, navigate to the “Promo” tab on the site. Here’s where the magic happens. **Enter the promo code RT900.** This free Bitcoin promo code 2024 is your golden ticket to some extra BTC in your wallet.
+**Step 2:** Use the Promo Code 💻 Once you’ve signed up, navigate to the “Promo” tab on the site.
+
+![](https://img001.prntscr.com/file/img001/XEyIjmaoQXGpCpznBAOySQ.png)
+
+ Here’s where the magic happens. **Enter the promo code RT900.** This free Bitcoin promo code 2024 is your golden ticket to some extra BTC in your wallet.
 
 ![](https://img001.prntscr.com/file/img001/i33Jp_poRn2DCoKvvEhBdw.png)
 
